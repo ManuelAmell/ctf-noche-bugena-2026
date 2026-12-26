@@ -1,0 +1,8 @@
+127.0.0.1 — "GET /salud HTTP/1.1" 200 101
+127.0.0.1 — "GET /api/v1/resumen-tributario?periodo=2026-11 HTTP/1.1" 200 538
+127.0.0.1 — "POST /api/v1/facturas HTTP/1.1" 201 413
+127.0.0.1 — "GET /api/v1/resumen-tributario?periodo=2026-11 HTTP/1.1" 200 880
+127.0.0.1 — "POST /api/v1/facturas HTTP/1.1" 422 78
+127.0.0.1 — "POST /api/v1/facturas HTTP/1.1" 403 61
+127.0.0.1 — "POST /api/v1/facturas HTTP/1.1" 403 61
+127.0.0.1 — "POST /api/v1/facturas HTTP/1.1" 201 407

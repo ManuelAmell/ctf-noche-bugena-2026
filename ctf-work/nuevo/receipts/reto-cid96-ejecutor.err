@@ -1,0 +1,1 @@
+error: start_failed: terminal_create: The structured claude session for this worker was refused: Orca couldn't open this chat's history right now. Try again.

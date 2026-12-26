@@ -1,0 +1,21 @@
+HTTP/2 303 
+cache-control: no-store
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'
+content-type: text/html; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Tue, 22 Dec 2026 15:13:30 GMT
+location: /carrito
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+server: gunicorn
+set-cookie: <REDACTED>
+vary: Cookie
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 203
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/carrito">/carrito</a>. If not, click the link.

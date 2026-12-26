@@ -1,0 +1,7 @@
+Firma tras ganar (confirmado por formato, solo faltaba el pase):
+- Endpoint: POST /operaciones/<ID>/firmar, form-urlencoded, campo _csrf=<token>. Manda ademas header X-CSRF-Token:<token> (pulso.js usa ese header; los forms usan el campo _csrf). Probé el formato y el server lo acepta (sin pase devuelve la pagina con "Falta un control de alerta vigente", no 400), asi que el request esta bien armado.
+- Token por sesion: en /operaciones/LB-6654 tras ganar, leer input[name="_csrf"].value (form de firmar/salir) o [data-csrf].dataset.csrf (widget pulso). Es el mismo token de sesion (vi data-csrf == _csrf de sesion). Rota por sesion, leelo del DOM en caliente.
+- EXPLOIT: dentro de los 90 s y con la MISMA sesion que gano, POST /operaciones/LB-8414/firmar (el RETENIDO, no LB-6654) con ese token. NO firmes LB-6654 primero (liberaria el normal y podria gastar el pase) y NO re-inicies control (podria rotar el sid y perder el pase).
+- Flag: regex VDP\{[^}]+\} en el cuerpo de la respuesta de firmar; fallback GET /operaciones/LB-8414/acta.
+
+Pauso todo POST (control/pulso/firmar); no consumo inicios. Sigo offline preparando evidencia/reporte. Avisame con la salida (HTTP + cuerpo del acta) y extraigo/verifico la flag y cierro el reporte.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A5563"/><stop offset="1" stop-color="#9DB8BA"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#c)"/>
+  <circle cx="512" cy="84" r="30" fill="#F6D7A2" opacity="0.75"/>
+  <path d="M0 190 C90 150 150 170 230 150 S400 170 470 145 S590 160 640 140 V250 H0 Z" fill="#3E6A73" opacity="0.55"/>
+  <g stroke="#173540" stroke-width="7" stroke-linecap="square" fill="none">
+    <path d="M96 292 V84 M190 292 V84 M96 150 H190"/>
+    <path d="M50 84 H420"/>
+    <path d="M143 40 L60 82 M143 40 L330 82 M143 40 V84" stroke-width="4"/>
+  </g>
+  <rect x="300" y="86" width="34" height="16" fill="#F2A541"/>
+  <path d="M308 102 V168 M326 102 V168" stroke="#173540" stroke-width="2.5"/>
+  <g><rect x="262" y="168" width="110" height="42" fill="#C4563A"/><path d="M276 175 V203 M292 175 V203 M308 175 V203 M324 175 V203 M340 175 V203 M356 175 V203" stroke="#8E3A26" stroke-width="4"/></g>
+  <g>
+    <rect x="236" y="250" width="110" height="42" fill="#F2A541"/><path d="M250 257 V285 M266 257 V285 M282 257 V285 M298 257 V285 M314 257 V285 M330 257 V285" stroke="#B87420" stroke-width="4"/>
+    <rect x="352" y="250" width="110" height="42" fill="#2F7F86"/><path d="M366 257 V285 M382 257 V285 M398 257 V285 M414 257 V285 M430 257 V285 M446 257 V285" stroke="#1E5A60" stroke-width="4"/>
+    <rect x="468" y="250" width="110" height="42" fill="#C4563A"/><path d="M482 257 V285 M498 257 V285 M514 257 V285 M530 257 V285 M546 257 V285 M562 257 V285" stroke="#8E3A26" stroke-width="4"/>
+    <rect x="410" y="205" width="110" height="42" fill="#E8E2D2"/><path d="M424 212 V240 M440 212 V240 M456 212 V240 M472 212 V240 M488 212 V240 M504 212 V240" stroke="#B9B19B" stroke-width="4"/>
+  </g>
+  <rect y="292" width="640" height="68" fill="#1E4450"/>
+  <g fill="#EAF1F0">
+    <path d="M0 236 C80 214 150 246 240 230 S420 250 500 232 S600 240 640 228 V262 C560 274 480 256 400 270 S220 256 140 270 S40 262 0 268 Z" opacity="0.42"/>
+    <path d="M0 292 C70 276 160 302 260 286 S440 304 520 288 S610 296 640 286 V322 C560 334 470 314 380 328 S200 312 110 326 S30 320 0 324 Z" opacity="0.5"/>
+  </g>
+</svg>

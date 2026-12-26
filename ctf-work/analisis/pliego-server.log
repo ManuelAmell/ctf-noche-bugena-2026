@@ -1,0 +1,7 @@
+127.0.0.1 - - [20/Dec/2026 10:28:07] "GET /salud HTTP/1.1" 200 80
+127.0.0.1 - - [20/Dec/2026 10:28:19] "POST /api/v1/expedientes/EXP-2026-0142/exportar HTTP/1.1" 201 212
+127.0.0.1 - - [20/Dec/2026 10:28:19] "GET /api/v1/exportaciones/pliego-exp-2026-0142-2f09f2d5.zip HTTP/1.1" 200 1602
+127.0.0.1 - - [20/Dec/2026 10:28:19] "POST /api/v1/expedientes/EXP-2026-0142/exportar HTTP/1.1" 201 232
+127.0.0.1 - - [20/Dec/2026 10:28:19] "GET /api/v1/exportaciones/pliego-exp-2026-0142-4da674a9.zip HTTP/1.1" 200 1710
+127.0.0.1 - - [20/Dec/2026 10:28:19] "POST /api/v1/expedientes/EXP-2026-0142/exportar HTTP/1.1" 400 65
+127.0.0.1 - - [20/Dec/2026 10:28:19] "POST /api/v1/expedientes/EXP-2026-0199/exportar HTTP/1.1" 404 56

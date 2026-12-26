@@ -1,0 +1,54 @@
+/* Red Andén: verde río, amarillo de señal y ladrillo de andén. */
+:root {
+  --brand: #10404a; --brand-ink: #fff; --accent: #b23f18; --senal: #f2b632;
+  --paper: #f3f6f2; --surface: #fff; --ink: #17282c; --muted: #51636a; --line: #d3ddd8;
+  --computador: #c2481f; --telefono: #16697a; --info: #16697a; --radius: 12px;
+  --font-display: "Avenir Next", "Trebuchet MS", var(--font);
+}
+.site-header { border-bottom: 6px solid var(--senal); }
+.portada { display: grid; gap: 1.5rem clamp(1.5rem, 4vw, 4rem); align-items: center; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.portada svg { width: 100%; }
+.seccion { margin-top: 2rem; }
+.barra { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1.5rem; }
+.numero { font-family: var(--mono); font-weight: 700; font-size: clamp(2.2rem, 1.6rem + 3vw, 3.6rem); letter-spacing: 0.06em; line-height: 1.15; margin: 0.25rem 0; overflow-wrap: normal; white-space: nowrap; }
+.numero-chico { font-family: var(--mono); font-weight: 700; font-size: 1.35rem; letter-spacing: 0.05em; white-space: nowrap; }
+.quiosco { border-left: 8px solid var(--senal); }
+.pasos { padding-left: 1.3rem; margin: 0 0 1rem; }
+.pasos li { margin-bottom: 0.5rem; }
+.datos { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); margin: 0; }
+.datos dt { color: var(--muted); font-size: 0.88rem; }
+.datos dd { margin: 0; font-weight: 700; font-size: 1.1rem; }
+.marca { font-family: var(--mono); font-size: 0.95rem; font-weight: 700; background: #fff4d3; border: 2px dashed var(--senal); border-radius: var(--radius); padding: 0.9rem; margin: 0.35rem 0 0.5rem; }
+.senas { display: grid; gap: 1.25rem clamp(1.25rem, 3vw, 2.5rem); align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.pantalla { width: 100%; max-width: 27rem; margin: 0 auto; }
+.pantalla svg { display: block; width: 100%; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); touch-action: manipulation; }
+.progreso { display: flex; gap: 0.4rem; list-style: none; padding: 0; margin: 0.25rem 0 1rem; }
+.progreso li { flex: 1; max-width: 4rem; height: 0.7rem; border-radius: 4px; background: var(--line); }
+.progreso li.lista { background: var(--brand); }
+.progreso li.ahora { background: var(--senal); }
+.opciones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; max-width: 27rem; margin: 0 auto; }
+.opciones button { padding: 0.3rem; background: #fff; border: 2px solid #8fa3a3; border-radius: 10px; cursor: pointer; font: inherit; color: var(--ink); }
+.opciones button:hover { border-color: var(--accent); }
+.opciones button:disabled { opacity: 0.45; cursor: default; }
+.opciones svg { display: block; width: 100%; }
+.mensaje { min-height: 1.6em; font-weight: 600; text-align: center; margin: 0.6rem 0; }
+.mensaje.bien { color: var(--ok); }
+.mensaje.mal { color: var(--bad); }
+.texto-piezas { margin-top: 0.75rem; }
+.texto-piezas p { margin: 0.4rem 0 0; }
+.entrada-numero { text-transform: uppercase; font-family: var(--mono) !important; font-size: 1.6rem !important; letter-spacing: 0.1em; text-align: center; }
+.entrada-numero::placeholder { color: #8b989c; }
+/* La vista del teléfono: una columna, como la de un aparato en la mano. */
+.movil { max-width: 31rem; }
+.estado { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; }
+.estado::before { content: ""; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--senal); border: 2px solid var(--ink); }
+.estado-ok::before { background: var(--ok); }
+@media (max-width: 40rem) { .table-stack thead { position: static; display: none; } }
+.codigo { white-space: nowrap; }
+.movil .pantalla { max-width: 19rem; }
+@media (min-width: 40.01rem) {
+  .movil .table { font-size: 0.9rem; }
+  .movil .table th, .movil .table td { padding: 0.5rem 0.45rem; }
+  .movil .table th { font-size: 0.75rem; letter-spacing: 0; overflow-wrap: normal; }
+  .movil .table td[data-label="Tiempo"] { white-space: nowrap; }
+}

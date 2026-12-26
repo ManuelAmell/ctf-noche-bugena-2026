@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Página no encontrada · Museo Guadual</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/guadual.css"></head>
+<body class="">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Museo Guadual</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="/visita">La visita</a>
+<a href="/ingresar">Ingresar</a>      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+<section class="wrap narrow error-page">
+  <p class="eyebrow">Error 404</p>
+  <h1>Página no encontrada</h1>
+  <p class="lead">La dirección no existe o ya no está disponible.</p>
+  <p><a class="btn btn-primary" href="/">Volver al inicio</a></p>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Museo Guadual · Casa de oficios · Salento</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>

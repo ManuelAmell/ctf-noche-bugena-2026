@@ -1,0 +1,3 @@
+Prefijo identico C1==C2: 16 bytes
+Cabecera comun (P1 primeros 15 bytes): b'NOTAR\xc3\x8dA SIRIRI'
+Keystream[:16] hex: cb61450193fd3d618fd9e2c84ff14faa

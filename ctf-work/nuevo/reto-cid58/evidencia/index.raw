@@ -1,0 +1,87 @@
+HTTP/2 200 
+cache-control: no-store
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'
+content-type: text/html; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Tue, 22 Dec 2026 23:04:01 GMT
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+server: gunicorn
+vary: Cookie
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 3173
+
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Red Andén</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+  <link rel="stylesheet" href="/static/anden.css">
+  
+</head>
+<body class="">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Red Andén</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        
+<a href="/tablero">Tablero</a>
+<a href="/ayuda">Ayuda</a>
+<a href="/ingresar">Ingresar</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+    
+      
+    
+    
+<div class="wrap" data-page="inicio">
+  <section class="portada">
+    <div>
+      <p class="eyebrow">Bicicletas compartidas · Montería</p>
+      <h1>Del andén al río, en bicicleta</h1>
+      <p class="lead">Seis estaciones, 54 bicicletas y un solo paso para salir a pedalear. Vincula tu teléfono con tu cuenta y llévala en el bolsillo.</p>
+      <p class="row">
+        <a class="btn btn-primary" href="/vincular">Vincular un teléfono</a>
+        <a class="btn" href="/telefono">Este es mi teléfono</a>
+      </p>
+    </div>
+    <svg viewBox="0 0 420 260" role="img" aria-label="Dibujo: una bicicleta en el andén, frente al río">
+      <rect width="420" height="260" rx="18" fill="#cfe6e4"/>
+      <circle cx="338" cy="58" r="27" fill="#f2b632"/>
+      <path d="M0 122c50-17 90 13 140 0s90 13 140 0 90 13 140 0v66H0z" fill="#16697a"/>
+      <path d="M40 150h70M190 160h90M320 146h60" stroke="#8cc3c4" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 184h420v58a18 18 0 0 1-18 18H18a18 18 0 0 1-18-18z" fill="#b9512c"/>
+      <path d="M0 212h420M60 184v28M150 184v28M240 184v28M330 184v28M105 212v48M195 212v48M285 212v48M375 212v48" stroke="#963b19" stroke-width="3"/>
+      <g fill="none" stroke="#10404a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="145" cy="164" r="38" fill="#ffffff66"/><circle cx="275" cy="164" r="38" fill="#ffffff66"/>
+        <path d="M145 164l40-70h58l32 70M185 94l32 70h-72M217 164l26-70M236 74h24M172 94h28"/>
+      </g>
+    </svg>
+  </section>
+  <section class="seccion grid" aria-label="Cómo funciona">
+    <div class="card"><h2>Pide un número</h2><p>Ingresa en el computador y pide un número para tu teléfono.</p></div>
+    <div class="card"><h2>Junta las dos pantallas</h2><p>Cada una enseña la mitad de una seña. Solo juntas la completan.</p></div>
+    <div class="card"><h2>Lleva tu cuenta</h2><p>Tus viajes y tu plan quedan a la mano, sin volver a escribir la clave.</p></div>
+  </section>
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Carrito · Mercado Totumo</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+  <link rel="stylesheet" href="/static/totumo.css">
+  <script src="/static/tienda.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Mercado Totumo</span>
+      </a>
+      
+      <nav class="site-nav" aria-label="Principal">
+        
+        <a href="/catalogo">Catálogo</a>
+        <a href="/compras-y-entregas">Entregas</a>
+        
+        <a href="/pedidos">Pedidos</a>
+        <a href="/cuenta">Saldo $42.600</a>
+        <a href="/carrito" aria-current="page">Carrito (2)</a>
+        <form method="post" action="/salir"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ"><button class="linklike" type="submit">Salir</button></form>
+        
+      </nav>
+      
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+    
+      
+    
+    
+<section class="wrap" data-page="carrito">
+  <h1>Tu carrito</h1>
+  
+  <div class="dos">
+    <ul class="lineas card">
+      
+      <li data-linea="cucharas-totumo">
+        <img class="foto foto-mini" src="/static/piezas/cucharas-totumo.svg" alt="Dibujo de la pieza «Par de cucharas»" width="320" height="240" draggable="false">
+        <div class="lineas__texto"><a href="/piezas/cucharas-totumo">Par de cucharas</a>
+          <span class="muted">$18.000 · Totumo y calabazo</span>
+          <div class="lineas__acciones">
+            
+            <form method="post" action="/carrito/piezas/cucharas-totumo/cantidad"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ">
+              <input type="number" name="cantidad" inputmode="numeric" min="1" max="5" value="1" required aria-label="Cantidad de Par de cucharas">
+              <button class="linklike" type="submit">Cambiar</button></form>
+            <form method="post" action="/carrito/piezas/cucharas-totumo/quitar"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ"><button class="linklike" type="submit" aria-label="Quitar Par de cucharas">Quitar</button></form>
+          </div>
+        </div>
+        <span class="lineas__valor">$18.000<small data-descuento-linea="7200">Cupón −$7.200</small></span>
+      </li>
+      
+      <li data-linea="cuenco-burilado">
+        <img class="foto foto-mini" src="/static/piezas/cuenco-burilado.svg" alt="Dibujo de la pieza «Cuenco burilado»" width="320" height="240" draggable="false">
+        <div class="lineas__texto"><a href="/piezas/cuenco-burilado">Cuenco burilado</a>
+          <span class="muted">$24.000 · Totumo y calabazo</span>
+          <div class="lineas__acciones">
+            
+            <form method="post" action="/carrito/piezas/cuenco-burilado/cantidad"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ">
+              <input type="number" name="cantidad" inputmode="numeric" min="1" max="5" value="1" required aria-label="Cantidad de Cuenco burilado">
+              <button class="linklike" type="submit">Cambiar</button></form>
+            <form method="post" action="/carrito/piezas/cuenco-burilado/quitar"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ"><button class="linklike" type="submit" aria-label="Quitar Cuenco burilado">Quitar</button></form>
+          </div>
+        </div>
+        <span class="lineas__valor">$24.000<small data-descuento-linea="9600">Cupón −$9.600</small></span>
+      </li>
+      
+    </ul>
+    <div class="card stack">
+      <dl class="cuentas">
+        <div><dt>Productos</dt><dd data-subtotal="42000">$42.000</dd></div>
+        <div><dt>Cupón TOTUMO40</dt><dd data-descuento="16800">−$16.800</dd></div>
+        <div class="cuentas__total"><dt>Total sin entrega</dt><dd data-total="25200">$25.200</dd></div>
+      </dl>
+      
+      <form method="post" action="/carrito/cupon/quitar"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ"><button class="linklike" type="submit">Quitar el cupón</button></form>
+      
+      <form class="form" method="post" action="/carrito/cerrar"><input type="hidden" name="_csrf" value="3zQ7tsihphi9i07XzN29hz4pOSOuBSaiuaaD2k09ziQ">
+        <div class="field"><label for="municipio">Municipio de entrega</label>
+<select id="municipio" name="municipio" required>
+  <option value="">Elige un municipio</option>
+  
+  <option value="valledupar">Valledupar · $7.000</option>
+  
+  <option value="la-paz">La Paz · $9.000</option>
+  
+  <option value="san-diego">San Diego · $9.000</option>
+  
+  <option value="manaure">Manaure · $11.000</option>
+  
+  <option value="codazzi">Agustín Codazzi · $13.000</option>
+  
+  <option value="bosconia">Bosconia · $15.000</option>
+  
+  <option value="pueblo-bello">Pueblo Bello · $16.000</option>
+  
+  <option value="aguachica">Aguachica · $19.000</option>
+  
+</select>
+</div>
+        <button class="btn btn-primary btn-block" type="submit">Cerrar el pedido</button>
+        <p class="hint">Lo pagas en el paso siguiente.</p>
+      </form>
+    </div>
+  </div>
+  
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Local 14 de la plaza artesanal, Valledupar</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+Libro de guardia
+Una hoja por turno. La de arriba es la más nueva.
+Hoja 28
+Wílmar Ocampo · en su turno
+Recibe la linterna de Ofelia Buriticá.
+Guarda la hoja anterior y abre esta, en blanco.
+Copia los ingresos de la noche:
+GU-••••-MKFH galería
+GU-••••-XK47 galería
+GU-••••-MKFH sala de reserva
+GU-JJXM-YPA6 galería
+Apaga la lámpara y sale a la ronda.
+Hoja 27
+Ofelia Buriticá
+Recibe la linterna de Hernán Loaiza.
+Guarda la hoja anterior y abre esta, en blanco.
+Copia los ingresos de la noche:
+GU-••••-MKFH galería
+GU-••••-XK47 galería
+GU-••••-MKFH sala de reserva
+GU-JJXM-YPA6 galería
+Apaga la lámpara y sale a la ronda.
+Entrega la linterna a Wílmar Ocampo.
+Hoja 26
+Hernán Loaiza
+Recibe la linterna de Wílmar Ocampo.
+Guarda la hoja anterior y abre esta, en blanco.
+Copia los ingresos de la noche:
+GU-••••-MKFH galería
+GU-••••-XK47 galería
+GU-••••-MKFH sala de reserva
+Apaga la lámpara y sale a la ronda.
+Abre la galería al pase GU-JJXM-YPA6
+Entrega la linterna a Ofelia Buriticá.
+Hoja 25
+Wílmar Ocampo
+Recibe la linterna de Hernán Loaiza.
+Guarda la hoja anterior y abre esta, en blanco.
+Copia los ingresos de la noche:
+GU-••••-MKFH galería
+GU-••••-XK47 galería
+GU-••••-MKFH sala de reserva
+Apaga la lámpara y sale a la ronda.
+Entrega la linterna a Hernán Loaiza.
+Hoja 24
+Hernán Loaiza
+Ronda completa, sin novedad.
+Abre la galería al pase GU-••••-MKFH
+Abre la galería al pase GU-••••-XK47
+Abre la sala de reserva al pase GU-••••-MKFH
+Entrega la linterna a Wílmar Ocampo.

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ronda · Museo Guadual</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/guadual.css"></head>
+<body class="">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Museo Guadual</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+<a href="/ronda">Ronda</a><a href="/libro">Libro de guardia</a>        <a href="/visita">La visita</a>
+        <form method="post" action="/salir"><input type="hidden" name="_csrf" value="_ZPshTLVU9vuYact8d7fMItMuwooBD3ytOVwo7yAVQ8"><button class="linklike" type="submit">Salir</button></form>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+<section class="wrap ronda" data-page="ronda">
+  <div class="ronda__camara">
+    <h1>La ronda de esta noche</h1>
+    <figure class="camara">
+      <img id="camara" src="/camara" alt="Cámara de la casa en vivo: dos pisos vistos en corte, a oscuras" width="640" height="480" draggable="false">
+      <figcaption><span id="senal" role="status">En vivo</span></figcaption>
+    </figure>
+  </div>
+  <div class="ronda__puertas">
+    <div class="pase"><p>Pase de visita · 1 entrada</p><strong>GU-JJXM-YPA6</strong></div>
+    <div class="puerta">
+  <div><h3>Galería</h3><p>Abierta a quien visita el museo de noche.</p></div>
+  <a class="btn" href="/galeria">Volver a entrar</a>
+</div>
+
+    <div class="puerta">
+  <div><h3>Sala de reserva</h3><p>Piezas en estudio, para investigación.</p></div>
+  <form method="post" action="/puertas/reserva">
+    <input type="hidden" name="_csrf" value="_ZPshTLVU9vuYact8d7fMItMuwooBD3ytOVwo7yAVQ8">
+    <input type="hidden" name="pase" value="GU-JJXM-YPA6">
+    <button class="btn btn-primary" type="submit" data-presentar aria-label="Presentar el pase en Sala de reserva">Presentar el pase</button>
+  </form>
+</div>
+
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Museo Guadual · Casa de oficios · Salento</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+<script src="/static/ronda.js" defer></script></body>
+</html>

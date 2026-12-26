@@ -1,0 +1,9 @@
+FLUJO NORMAL (ceremonia C-44E2D1, acta AY-MYE4R corriente):
+1. POST /ceremonias  (acta=AY-MYE4R)            -> abre ceremonia, redirect /ceremonia
+2. FIS POST /ceremonia/<cid>/entrar             -> fase pasa a "clave"
+3. GET /ceremonia/<cid>/mitad (cada llave)      -> APNG 640x288, 4 simbolos en movimiento
+   Tesoreria=TCTP  Fiscalia=KXC7 (ejemplo de esta ceremonia)
+4. POST /ceremonia/<cid>/clave  tesoreria=..&fiscalia=..  (cada llave) -> {"ok":true}, fase "firma"
+5. POST /ceremonia/<cid>/firma  acta=AY-MYE4R  (cada llave, dentro de 5s) -> terminada:true
+   El campo oculto "acta" lo envia el CLIENTE en cada firma.
+Constancia: "Abierta para el acta: AY-MYE4R" + Primera firma Tesoreria + Segunda Fiscalia + Ejecutada.

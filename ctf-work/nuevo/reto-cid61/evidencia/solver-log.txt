@@ -1,0 +1,5 @@
+[+] C1 (sobre1) = 1353 bytes
+[+] C2 (sobre2) = 566 bytes
+[+] P1 (aviso)  = 1353 bytes
+
+[FLAG] VDP{lote8_k01_fyskzwb8ghc0m7}

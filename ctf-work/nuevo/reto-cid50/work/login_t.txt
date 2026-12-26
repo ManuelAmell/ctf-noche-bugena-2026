@@ -1,0 +1,21 @@
+HTTP/2 303 
+cache-control: no-store
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'
+content-type: text/html; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Tue, 22 Dec 2026 17:25:23 GMT
+location: /actas
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+server: gunicorn
+set-cookie: yarumo_sesion=[REDACTED]; Expires=Tue, 22 Dec 2026 20:25:23 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+vary: Cookie
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 199
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/actas">/actas</a>. If not, click the link.

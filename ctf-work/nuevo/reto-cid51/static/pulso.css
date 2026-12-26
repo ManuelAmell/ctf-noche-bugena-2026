@@ -1,0 +1,11 @@
+/* Pulso: la pantalla de las rondas. Usa los colores de base.css. */
+.pulso [hidden] { display: none !important; }
+.pulso__aviso { font-weight: 600; }
+.pulso__juego { width: min(100%, calc((100dvh - 7rem) * 0.837), 34rem); margin: 0 auto; scroll-margin-top: 0.5rem; }
+.pulso__marcador { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.75rem; font-weight: 700; }
+.pulso__barra { height: 0.6rem; background: var(--line, #ccd); margin-bottom: 0.5rem; overflow: hidden; }
+.pulso__barra i { display: block; height: 100%; background: var(--info, #23627A); transform-origin: left; }
+.pulso__lienzo { position: relative; background: #DDE4E4; touch-action: manipulation; }
+.pulso__lienzo canvas { display: block; width: 100%; height: auto; cursor: pointer; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+.pulso__cuenta { position: absolute; inset: 0; display: grid; place-content: center; margin: 0; font-size: 4rem; font-weight: 700; color: #22343B; }
+.pulso__toque { position: absolute; width: 3.4rem; height: 3.4rem; margin: -1.7rem 0 0 -1.7rem; border: 5px solid #14252C; outline: 3px solid #FFF; border-radius: 50%; pointer-events: none; }

@@ -1,0 +1,19 @@
+CAMBIO DE ROL APROBADO POR EL USUARIO (para ahorrar tu cuota de 5h que ya va por 79% y acelerar con Codex al 0%):
+
+A partir de ahora (justo al terminar de canjear la flag del Reto 08):
+- NO audites ni redactes reportes de Reto 17, 18, 19 ni de los retos con máquina. Eso lo hará Codex en paralelo.
+- Tú eres el operador EXCLUSIVO de Brave (una sola pestaña): descargas, prender/apagar máquinas, subir .md de Codex y canjear flags.
+
+HAZ SOLO ESTOS 3 PASOS AHORA Y LUEGO DETENTE A ESPERAR QUE TE AVISE CON REPORTES LISTOS:
+
+1. Descarga los archivos + guarda el texto completo del enunciado ("El reto", "Archivos", "Qué se envía", "Pistas" si hay) de los 3 retos de Código offline:
+   - Reto 17 (https://ctf.vdp.do/vdp/challenges/18) -> /home/amell/orca/workspaces/CVT/loggerhead/ctf-work/descargas/reto17-ceiba/ (guarda enunciado.md + descarga y descomprime los archivos)
+   - Reto 18 (https://ctf.vdp.do/vdp/challenges/19) -> /home/amell/orca/workspaces/CVT/loggerhead/ctf-work/descargas/reto18-nubeclara/ (guarda enunciado.md + descarga y descomprime los archivos)
+   - Reto 19 (https://ctf.vdp.do/vdp/challenges/20) -> /home/amell/orca/workspaces/CVT/loggerhead/ctf-work/descargas/reto19-faro/ (guarda enunciado.md + descarga y descomprime los archivos)
+
+2. Prende las 3 máquinas del Lote 2A (máximo 3 a la vez) y guarda el enunciado completo + URL/IP/puerto + "Qué se envía" de cada una en /home/amell/orca/workspaces/CVT/loggerhead/ctf-work/maquinas-lote2a.md:
+   - Reto 24 (https://ctf.vdp.do/vdp/challenges/25 — Redes · Portería de Señales)
+   - Reto 05 (https://ctf.vdp.do/vdp/challenges/6 — API · Vía Sur Logística)
+   - Reto 06 (https://ctf.vdp.do/vdp/challenges/7 — API · Nido Talento)
+
+3. Actualiza /home/amell/orca/workspaces/CVT/loggerhead/ctf-reportes/COLA-ENVIOS.md (y PROGRESO.md con Reto 08) indicando qué quedó descargado y qué 3 máquinas quedaron prendidas, y DETÉN TU TURNO para ahorrar cuota hasta que yo te envíe el aviso de reportes listos para subir.

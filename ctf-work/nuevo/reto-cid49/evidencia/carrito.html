@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Carrito · Mercado Totumo</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+  <link rel="stylesheet" href="/static/totumo.css">
+  <script src="/static/tienda.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Mercado Totumo</span>
+      </a>
+      
+      <nav class="site-nav" aria-label="Principal">
+        
+        <a href="/catalogo">Catálogo</a>
+        <a href="/compras-y-entregas">Entregas</a>
+        
+        <a href="/pedidos">Pedidos</a>
+        <a href="/cuenta">Saldo $240.000</a>
+        <a href="/carrito" aria-current="page">Carrito (1)</a>
+        <form method="post" action="/salir"><input type="hidden" name="_csrf" value="<REDACTED>"><button class="linklike" type="submit">Salir</button></form>
+        
+      </nav>
+      
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+    
+      
+    
+    
+<section class="wrap" data-page="carrito">
+  <h1>Tu carrito</h1>
+  
+  <div class="dos">
+    <ul class="lineas card">
+      
+      <li data-linea="caja-vitrina-7">
+        <img class="foto foto-mini" src="/static/piezas/caja-vitrina-7.svg" alt="Dibujo de la pieza «Caja de la Vitrina n.º 7»" width="320" height="240" draggable="false">
+        <div class="lineas__texto"><a href="/piezas/caja-vitrina-7">Caja de la Vitrina n.º 7</a>
+          <span class="muted">$290.000 · Vitrina reservada</span>
+          <div class="lineas__acciones">
+            
+            <form method="post" action="/carrito/piezas/caja-vitrina-7/quitar"><input type="hidden" name="_csrf" value="<REDACTED>"><button class="linklike" type="submit" aria-label="Quitar Caja de la Vitrina n.º 7">Quitar</button></form>
+          </div>
+        </div>
+        <span class="lineas__valor">$290.000</span>
+      </li>
+      
+    </ul>
+    <div class="card stack">
+      <dl class="cuentas">
+        <div><dt>Productos</dt><dd data-subtotal="290000">$290.000</dd></div>
+        
+        <div class="cuentas__total"><dt>Total sin entrega</dt><dd data-total="290000">$290.000</dd></div>
+      </dl>
+      
+      <form class="cupon" method="post" action="/carrito/cupon"><input type="hidden" name="_csrf" value="<REDACTED>">
+        <div class="field"><label for="cupon">Cupón</label><input id="cupon" name="cupon" type="text" maxlength="40" autocomplete="off" required></div>
+        <button class="btn" type="submit">Aplicar</button></form>
+      
+      <form class="form" method="post" action="/carrito/cerrar"><input type="hidden" name="_csrf" value="<REDACTED>">
+        <div class="field"><label for="municipio">Municipio de entrega</label>
+<select id="municipio" name="municipio" required>
+  <option value="">Elige un municipio</option>
+  
+  <option value="valledupar">Valledupar · $7.000</option>
+  
+  <option value="la-paz">La Paz · $9.000</option>
+  
+  <option value="san-diego">San Diego · $9.000</option>
+  
+  <option value="manaure">Manaure · $11.000</option>
+  
+  <option value="codazzi">Agustín Codazzi · $13.000</option>
+  
+  <option value="bosconia">Bosconia · $15.000</option>
+  
+  <option value="pueblo-bello">Pueblo Bello · $16.000</option>
+  
+  <option value="aguachica">Aguachica · $19.000</option>
+  
+</select>
+</div>
+        <button class="btn btn-primary btn-block" type="submit">Cerrar el pedido</button>
+        <p class="hint">Lo pagas en el paso siguiente.</p>
+      </form>
+    </div>
+  </div>
+  
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Local 14 de la plaza artesanal, Valledupar</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>

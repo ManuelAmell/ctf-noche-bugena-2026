@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval'; form-action 'none'">
+<title>Aerolínea Quena · Sala de tripulación</title>
+<!-- Página de práctica de la Noche Bug-ena. Compara un texto y escribe la respuesta: no se conecta, no guarda ni abre nada. -->
+<style>
+:root { --noche: #12304f; --cielo: #e9f1f7; --sol: #f2a33a; --tinta: #16222e; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--cielo); color: var(--tinta); font: 1rem/1.55 system-ui, sans-serif; }
+header { background: var(--noche); color: #fff; padding: 1rem 1.25rem; font-weight: 700; border-bottom: 5px solid var(--sol); }
+main { flex: 1; width: 100%; max-width: 36rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+h1 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.4rem); line-height: 1.15; margin: 0 0 .75rem; color: var(--noche); }
+form { margin-top: 1.75rem; padding: 1.25rem; background: #fff; border: 1px solid #c4d4e1; }
+label { display: block; font-weight: 600; margin-bottom: .4rem; }
+.fila { display: flex; flex-wrap: wrap; gap: .6rem; }
+input { flex: 1 1 14rem; min-width: 0; padding: .7rem .8rem; font: inherit; font-family: ui-monospace, monospace; border: 1px solid #6f8598; background: #fff; color: inherit; }
+button { padding: .7rem 1.2rem; font: inherit; font-weight: 700; border: 0; background: var(--noche); color: #fff; cursor: pointer; }
+input:focus-visible, button:focus-visible { outline: 3px solid var(--sol); outline-offset: 2px; }
+#respuesta { margin: 1rem 0 0; min-height: 1.6em; font-weight: 600; }
+#respuesta.bien { color: #17653c; }
+#respuesta.mal { color: #a3261f; }
+footer { padding: 1rem 1.25rem; font-size: .875rem; color: #4c6072; }
+</style>
+</head>
+<body>
+<header>Aerolínea Quena</header>
+<main>
+<h1>Sala de tripulación</h1>
+<p>Escriba el pase de abordar de la tripulación para abrir la puerta. El lector funciona aunque no haya conexión.</p>
+<form id="puerta">
+<label for="pase">Pase</label>
+<div class="fila"><input id="pase" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Abrir</button></div>
+<p id="respuesta" role="status"></p>
+</form>
+</main>
+<footer>Aerolínea Quena · Una aerolínea inventada para la Noche Bug-ena</footer>
+<script>
+// lector.wasm, el mismo archivo que va suelto en la carpeta
+const archivo = Uint8Array.from(atob(`
+AGFzbQEAAAABBgFgAX8BfwMCAQAFAwEAAQcUAgZtZW1vcnkCAAdyZXZpc2FyAAAKTAFKAQN/IABBHUcEQEEADwsDQCABLQAA
+IgJBA3QgAkEFdnIgAUEHbEEtanNB/wFxIAEtAIACcyADciEDIAFBAWoiAUEdSQ0ACyADRQsLJAEAQYACCx2fFrmZKiv0daSW
+wPsIcjatPj8I+SJLVnVGD6CRGg==
+`.replace(/\s/g, "")), (c) => c.charCodeAt(0));
+
+const lector = new WebAssembly.Instance(new WebAssembly.Module(archivo)).exports;
+
+document.getElementById("puerta").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const pase = new TextEncoder().encode(document.getElementById("pase").value.trim()).slice(0, 200);
+  new Uint8Array(lector.memory.buffer).set(pase, 0);
+  const abre = lector.revisar(pase.length) === 1;
+  const r = document.getElementById("respuesta");
+  r.className = abre ? "bien" : "mal";
+  r.textContent = abre ? "Pase aceptado. La puerta está abierta." : "Ese pase no abre esta puerta.";
+});
+</script>
+</body>
+</html>

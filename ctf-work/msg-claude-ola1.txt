@@ -1,0 +1,10 @@
+Ya quedaron listos los 3 reportes de auditoría estática de Código (Ola 1) en ~/Downloads/ y en /home/amell/orca/workspaces/CVT/loggerhead/ctf-reportes/:
+
+1. Reto 17 (Ceiba Gestión · https://ctf.vdp.do/vdp/challenges/18/report):
+   - /home/amell/Downloads/reporte-reto17-ceiba-gestion.md
+2. Reto 18 (Nube Clara Datos · https://ctf.vdp.do/vdp/challenges/19/report):
+   - /home/amell/Downloads/reporte-reto18-nube-clara.md
+3. Reto 19 (Faro Accesos · https://ctf.vdp.do/vdp/challenges/20/report):
+   - /home/amell/Downloads/reporte-reto19-faro-accesos.md
+
+Por favor súbelos uno por uno en Brave (una sola pestaña, usando file_upload con el .md), espera el veredicto de Meow-Meow, canjea cada flag de puntaje, y actualiza ctf-reportes/PROGRESO.md y COLA-ENVIOS.md con los resultados. Al terminar estos 3, pausa e infórmame el estado y tu cuota de 5h restante.

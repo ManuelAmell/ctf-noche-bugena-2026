@@ -1,0 +1,92 @@
+HTTP/2 200 
+cache-control: no-store
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'
+content-type: text/html; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Tue, 22 Dec 2026 18:34:31 GMT
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+server: gunicorn
+set-cookie: alborada_sesion=[REDACTED]; Expires=Tue, 22 Dec 2026 21:34:31 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+vary: Cookie
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 3601
+
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Estación de escucha · Fonoteca Alborada</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+  <link rel="stylesheet" href="/static/alborada.css">
+  <script src="/static/alborada.js" defer></script>
+</head>
+<body class="">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Fonoteca Alborada</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        
+<a href="/reglamento">Reglamento</a>
+
+<a href="/salas">Salas</a>
+<a href="/escucha">Escucha</a>
+<form method="post" action="/salir"><input type="hidden" name="_csrf" value="edprfxw6BReZuZ7W1uwezTEufhvRgSUw09i_cZLuZOM"><button class="linklike" type="submit">Salir (oyente)</button></form>
+
+
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+    
+      
+    
+    
+<section class="wrap stack" data-page="escucha">
+  <h1>Estación de escucha</h1>
+  
+  <p class="lead">Vas a oír 22 segundos grabados una noche de lluvia y a responder seis preguntas sobre tres sonidos: campana, madera y soplo.</p>
+  
+  <h2>1. Ponte los audífonos y conoce los sonidos</h2>
+  <p>Cada muestra suena primero por el oído <strong>izquierdo</strong>, más grave, y después por el <strong>derecho</strong>, más aguda. Si las oyes al revés, cambia los audífonos de lado. Hace falta oír por los dos.</p>
+  <div class="grid sonidos">
+    
+    <div class="card"><h3 id="s-campana">Campana</h3><p>Metálica, se queda vibrando.</p>
+      <audio controls preload="none" src="/sonidos/campana.wav" aria-labelledby="s-campana"></audio></div>
+    
+    <div class="card"><h3 id="s-madera">Madera</h3><p>Un golpe seco y corto.</p>
+      <audio controls preload="none" src="/sonidos/madera.wav" aria-labelledby="s-madera"></audio></div>
+    
+    <div class="card"><h3 id="s-soplo">Soplo</h3><p>Aire largo, como soplar una botella.</p>
+      <audio controls preload="none" src="/sonidos/soplo.wav" aria-labelledby="s-soplo"></audio></div>
+    
+    <div class="card card-no"><h3 id="s-gotera">Gotera</h3><p>No cuenta. Es un «blup» que sube.</p>
+      <audio controls preload="none" src="/sonidos/gotera.wav" aria-labelledby="s-gotera"></audio></div>
+    
+  </div>
+  <p>En la prueba, los sonidos cambian de altura y de volumen y a veces se montan uno sobre otro. De fondo hay lluvia, agua, viento, grillos, una gotera y una lancha: nada de eso cuenta.</p>
+  <h2>2. Haz la prueba</h2>
+  <ul><li>Tienes 4 minutos. Puedes repetir la grabación las veces que quieras.</li>
+  <li>Cada prueba se responde una sola vez. Si se te acaba el tiempo, no cuenta como error.</li>
+  <li>Te sirve papel y lápiz: atiende un solo sonido en cada pasada.</li></ul>
+  <form method="post" action="/escucha/nueva" data-envio="Preparando la grabación…"><input type="hidden" name="_csrf" value="edprfxw6BReZuZ7W1uwezTEufhvRgSUw09i_cZLuZOM"><button class="btn btn-primary" type="submit">Empezar la prueba</button></form>
+  
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Tumaco, Nariño</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>

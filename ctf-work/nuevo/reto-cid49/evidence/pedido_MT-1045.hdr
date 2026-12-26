@@ -1,0 +1,15 @@
+HTTP/2 200 
+cache-control: no-store
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'
+content-type: text/html; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Tue, 22 Dec 2026 15:14:53 GMT
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+server: gunicorn
+set-cookie: totumo_sesion=<REDACTED>; Expires=Tue, 22 Dec 2026 18:14:53 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+vary: Cookie
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 4596
+

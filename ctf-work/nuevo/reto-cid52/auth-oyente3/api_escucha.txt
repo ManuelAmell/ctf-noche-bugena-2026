@@ -1,0 +1,7 @@
+URL: https://2cfdca783cf9.vpd.do/api/escucha
+STATUS: 404
+Content-Length: 118
+Content-Type: application/json
+Set-Cookie: alborada_sesion=[REDACTED]; Expires=Tue, 22 Dec 2026 21:33:46 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+
+{"error":{"code":404,"detalle":"La dirección no existe o ya no está disponible.","titulo":"Página no encontrada"}}

@@ -1,0 +1,88 @@
+/* Mercado Totumo: verde de monte, barro y la pulpa clara del totumo recién abierto. */
+:root {
+  --brand: #1f4a3b; --brand-ink: #fdf9ee; --accent: #b4502b; --mostaza: #e2a93b; --paper: #fbf6ea; --surface: #fffdf7;
+  --ink: #24302a; --muted: #5a655d; --line: #e0d8c3; --ok: #22704a; --bad: #a82a1e; --info: #1f4a3b; --radius: 6px;
+  --font-display: "Avenir Next", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+h1, h2 { letter-spacing: -0.01em; font-weight: 700; text-wrap: balance; }
+.site-header { border-bottom: 6px solid var(--mostaza); }
+.site-nav { gap: 0.1rem 1.1rem; }
+.seccion { margin-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.badge-info { background: #f6e6bf; color: #6b4a08; }
+.badge-off { background: #e9e4d6; color: #4d554f; }
+.precio { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin-bottom: 0.6rem; }
+.foto { display: block; width: 100%; border-radius: var(--radius); background: #efe5cc; }
+
+.portada { display: grid; gap: 1.5rem 3rem; align-items: center; }
+.portada h1 { font-size: clamp(1.9rem, 1.4rem + 2.2vw, 3.1rem); line-height: 1.08; }
+.portada > img { width: 100%; border-radius: var(--radius); }
+@media (min-width: 56rem) { .portada { grid-template-columns: 1fr 1.05fr; } }
+
+.cupones { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.cupones li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.8rem; padding: 0.9rem 1.1rem; background: #f6e6bf; border: 2px dashed #c08a22; border-radius: var(--radius); }
+.cupones strong { font-size: 1.6rem; }
+.cupones code { margin-left: auto; font-size: 1.05rem; font-weight: 700; }
+
+.piezas { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
+.cuentas + form + .hint { margin-top: 0.5rem; }
+@media (max-width: 40rem) { .piezas { grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.25rem), 1fr)); gap: 1.25rem 0.9rem; } }
+.pieza a { display: grid; gap: 0.1rem; color: var(--ink); text-decoration: none; }
+.pieza .foto { margin-bottom: 0.5rem; }
+.pieza__cat { font-size: 0.88rem; color: var(--muted); }
+.pieza__nombre { font-weight: 700; font-size: 1.08rem; }
+.pieza a:hover .pieza__nombre { text-decoration: underline; }
+.pieza__precio { color: var(--accent); font-weight: 600; }
+
+.vitrina { display: grid; gap: 1.5rem; align-items: center; background: var(--brand); color: var(--brand-ink); border-radius: var(--radius); padding: clamp(1rem, 0.6rem + 2vw, 2rem); }
+.vitrina .precio { color: var(--mostaza); }
+.vitrina .btn { background: var(--mostaza); border-color: var(--mostaza); color: #24302a; }
+.vitrina .btn:hover { background: var(--brand-ink); border-color: var(--brand-ink); color: #24302a; }
+.ficha { display: grid; gap: 1.5rem 2.5rem; align-items: start; }
+@media (min-width: 48rem) { .vitrina { grid-template-columns: 20rem 1fr; } .ficha { grid-template-columns: 1.1fr 1fr; } }
+.agregar { max-width: 16rem; }
+
+.filtros { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.5rem; }
+.cats { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
+.cats a { padding: 0.4rem 0; }
+.cats a[aria-current] { color: var(--ink); font-weight: 700; text-decoration-thickness: 3px; text-decoration-color: var(--mostaza); }
+.orden { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.orden select { width: auto; }
+
+.dos { display: grid; gap: 1.25rem; align-items: start; }
+@media (min-width: 56rem) { .dos { grid-template-columns: 1.6fr 1fr; } }
+.lineas { list-style: none; margin: 0; padding: 0; }
+.lineas.card { padding: 0 clamp(1rem, 0.8rem + 1vw, 1.5rem); }
+.lineas li { display: grid; grid-template-columns: 4.5rem 1fr auto; gap: 0.9rem; padding: 1rem 0; align-items: start; }
+.lineas li + li { border-top: 1px solid var(--line); }
+.lineas__texto { display: grid; gap: 0.15rem; font-size: 0.95rem; min-width: 0; }
+.lineas__texto > a { font-weight: 700; font-size: 1.05rem; }
+.lineas__valor { font-weight: 700; text-align: right; white-space: nowrap; }
+.lineas__valor small { display: block; font-weight: 500; color: var(--ok); }
+.lineas__acciones, .lineas__acciones form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.9rem; }
+.lineas__acciones { margin-top: 0.4rem; }
+.lineas__acciones input[type=number] { width: 4.5rem; min-height: 2.4rem; }
+.linklike { color: var(--brand); min-height: 2rem; }
+@media (max-width: 30rem) {
+  .lineas li { grid-template-columns: 3.5rem 1fr; }
+  .lineas__valor { grid-column: 2; text-align: left; }
+}
+.cuentas { margin: 0; }
+.cuentas div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; }
+.cuentas dd { margin: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cuentas .cuentas__total { border-top: 2px solid var(--ink); margin-top: 0.4rem; padding-top: 0.6rem; font-weight: 700; font-size: 1.2rem; }
+.cupon { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; }
+.cupon .field { flex: 1 1 9rem; min-width: 0; }
+.titulo-estado { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; margin-bottom: 0.2em; }
+.titulo-estado .badge { font-family: var(--font); letter-spacing: 0; }
+.saldo strong { font-size: 1.8rem; margin-left: 0.4rem; color: var(--accent); }
+.texto h2 { margin-top: 1.6em; }
+.texto li { margin-bottom: 0.4em; }
+.recibo { border-top: 6px solid var(--mostaza); }
+.codigo { margin-top: 1.25rem; padding: 1rem; background: #f6e6bf; border-radius: var(--radius); }
+.codigo p { margin: 0 0 0.3rem; font-weight: 700; }
+.codigo code { font-size: 1.05rem; overflow-wrap: anywhere; }
+.reloj { margin-bottom: 1rem; font-size: 3.4rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: var(--accent); }
+[data-depurar] .lineas li { outline: 1px dashed var(--mostaza); }
+.table .badge { justify-self: start; align-self: start; }
+.tarifas td:not(:first-child) { white-space: nowrap; }
+@media (max-width: 30rem) { .tarifas th, .tarifas td { padding-left: 0.45rem; padding-right: 0.45rem; } }

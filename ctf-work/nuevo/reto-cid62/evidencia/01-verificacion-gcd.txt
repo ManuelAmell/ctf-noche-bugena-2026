@@ -1,0 +1,28 @@
+=== Public key params ===
+equipo-01: e=65537, n_bits=2048
+equipo-02: e=65537, n_bits=2048
+equipo-03: e=65537, n_bits=2048
+equipo-04: e=65537, n_bits=2048
+equipo-05: e=65537, n_bits=2048
+equipo-06: e=65537, n_bits=2048
+equipo-07: e=65537, n_bits=2048
+equipo-08: e=65537, n_bits=2048
+equipo-09: e=65537, n_bits=2048
+equipo-10: e=65537, n_bits=2048
+equipo-11: e=65537, n_bits=2048
+equipo-12: e=65537, n_bits=2048
+
+=== Full pairwise GCD sweep (all 12 keys) ===
+  SHARED PRIME between equipo-04 and equipo-09: gcd bits=1024
+
+equipo-09 factored via shared prime with equipo-04
+  p (shared) bits=1024, q bits=1024, p prime? trust openssl; p*q==n09: True
+  ciphertext len=256 bytes
+
+=== DECRYPTED PLAINTEXT ===
+Registro Bambuco. Para el equipo 09, vereda La Ceibita.
+Código para abrir el libro de nacimientos:
+VDP{lote8_k03_ruimytjb0ez9cy}
+
+
+FLAG: VDP{lote8_k03_ruimytjb0ez9cy}

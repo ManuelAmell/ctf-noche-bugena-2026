@@ -1,0 +1,65 @@
+/* Puerto Bruma: azul de madrugada, naranja de señalización y gris de niebla. Encima de base.css. */
+:root {
+  --brand: #173540; --brand-ink: #F1F6F5; --accent: #F2A541; --accent-ink: #8A4B08; --paper: #EFF4F3; --surface: #FFFFFF;
+  --ink: #16282F; --muted: #4C626A; --line: #CBD8D8; --ok: #1C6B4A; --bad: #A8321F; --info: #23627A; --radius: 6px;
+  --font-display: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+}
+[hidden] { display: none !important; }
+a:hover { color: var(--accent-ink); }
+:focus-visible { outline-color: var(--accent-ink); }
+.site-header :focus-visible, .hero :focus-visible { outline-color: var(--accent); }
+.site-header { border-bottom: 4px solid var(--accent); }
+.brand__name { font-family: var(--font-display); font-size: 1.35rem; letter-spacing: 0.01em; }
+.site-nav form { display: inline; }
+h1, h2, h3 { font-weight: 700; }
+.btn:hover { border-color: var(--accent-ink); color: var(--accent-ink); }
+.btn-primary:hover { background: #24505F; border-color: #24505F; color: var(--brand-ink); }
+.btn-naranja { background: var(--accent); border-color: var(--accent); color: var(--brand); }
+.btn-naranja:hover { background: #FFBE66; border-color: #FFBE66; color: var(--brand); }
+.migas { font-size: 0.9rem; margin-bottom: 0.75rem; }
+
+.site-main:has(> .hero) { padding-top: 0; }
+.hero { background: var(--brand); color: var(--brand-ink); }
+.hero__in { display: grid; gap: 1.5rem; align-items: center; padding-top: clamp(1.5rem, 1rem + 3vw, 3.5rem); padding-bottom: clamp(1.5rem, 1rem + 3vw, 3.5rem); }
+.hero h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.3rem); }
+.hero .lead { color: #D3E0E0; }
+.hero .eyebrow { color: var(--accent); }
+.hero__img { display: block; width: 100%; border-radius: var(--radius); }
+@media (min-width: 56rem) { .hero__in { grid-template-columns: 1fr 1.1fr; } }
+.tramo { padding-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+.grid .card { border-top: 4px solid var(--accent); }
+.grid .card p:last-child { margin-bottom: 0; }
+
+.cuadro { padding: 0; overflow: hidden; }
+.cuadro .badge { justify-self: start; }
+.cuadro td { vertical-align: middle; }
+.cuadro tr:last-child td { border-bottom: 0; }
+.nw, .cuadro th { white-space: nowrap; }
+.id { font-family: var(--mono); font-weight: 700; white-space: nowrap; }
+.badge-ret { background: #FBE6DF; color: var(--bad); }
+.badge-lista { background: #FDEED6; color: #7A4206; }
+
+.datos { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); margin: 0 0 1.25rem; }
+.datos > div { background: var(--surface); border-left: 4px solid var(--accent); padding: 0.5rem 0.8rem; }
+.datos dt { font-size: 0.82rem; font-weight: 700; color: var(--muted); }
+.datos dd { margin: 0; font-weight: 600; }
+
+.consola { max-width: 49rem; }
+.consola .card { margin-bottom: 1rem; scroll-margin-top: 0.5rem; }
+.consola .card > :last-child { margin-bottom: 0; }
+.reloj { display: flex; align-items: center; gap: 0.8rem; font-weight: 700; margin-bottom: 0.75rem; }
+.reloj span { min-width: 3.2rem; }
+progress { -webkit-appearance: none; appearance: none; flex: 1; height: 0.6rem; border: 0; background: var(--line); color: var(--info); }
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--info); }
+progress::-moz-progress-bar { background: var(--info); }
+@media (max-width: 40rem) {
+  .consola .card { padding: 0.9rem; }
+}
+@media (max-width: 34rem) { .pulso .pulso__juego { width: auto; margin: 0 -0.9rem; } .pulso__marcador { padding: 0 0.9rem; } }
+
+.acta { border-top: 6px solid var(--brand); }
+.acta--observada { border-top-color: var(--bad); }
+.marca { display: block; font-family: var(--mono); font-size: 1.1rem; font-weight: 700; background: #FBE6DF; border: 1px dashed var(--bad); padding: 0.8rem; }
+.articulos { padding-left: 1.3rem; }
+.articulos li { margin-bottom: 0.8rem; }

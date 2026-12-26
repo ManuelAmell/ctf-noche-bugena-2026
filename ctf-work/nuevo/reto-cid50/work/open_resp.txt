@@ -1,0 +1,21 @@
+HTTP/2 303 
+cache-control: no-store
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'
+content-type: text/html; charset=utf-8
+cross-origin-opener-policy: same-origin
+date: Tue, 22 Dec 2026 17:31:43 GMT
+location: /actas
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+server: gunicorn
+set-cookie: yarumo_sesion=.eJwNjj0KwkAQRq8yTB2Cggqms1ALrWIUfwhhzM7qQtyEmSQKIYfxLF7Mrb7i8R7fgEWpYjHBrK_S9PDhq0wPVb0lWWhPztTdQ9_nZWbXO0_HzWlvNxeMsLAV6ZMVk9uA0IbBO5kA9gRKFYFhsE5eBKzt7wsli5AhaGoB5UcnzpCJYXUXBvYwh5fzMJmBxpiPeeg3HGTPPqRb6TjCzpnwsmWthcURjn9wwz-k.ayqz_w.uUeZHHmXdYXtnOLkzuj1bRxa1jk; Expires=Tue, 22 Dec 2026 20:31:43 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+vary: Cookie
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-length: 199
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/actas">/actas</a>. If not, click the link.

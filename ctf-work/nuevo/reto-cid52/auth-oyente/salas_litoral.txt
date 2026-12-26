@@ -1,0 +1,66 @@
+URL: https://2cfdca783cf9.vpd.do/salas/litoral
+STATUS: 200
+Content-Length: 2181
+Content-Type: text/html; charset=utf-8
+Set-Cookie: alborada_sesion=[REDACTED]; Expires=Tue, 22 Dec 2026 21:33:03 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sala Litoral · Fonoteca Alborada</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+  <link rel="stylesheet" href="/static/alborada.css">
+  
+</head>
+<body class="">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Fonoteca Alborada</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        
+<a href="/reglamento">Reglamento</a>
+
+<a href="/salas">Salas</a>
+<a href="/escucha">Escucha</a>
+<form method="post" action="/salir"><input type="hidden" name="_csrf" value="HSCONwjsJa1maRPoE_4s43KTT-TGq6C9zx16XsnrAQ0"><button class="linklike" type="submit">Salir (oyente)</button></form>
+
+
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+    
+      
+    
+    
+<section class="wrap narrow stack" data-page="sala">
+  <p class="eyebrow">Consulta: sala de escucha</p>
+  <h1>Sala Litoral</h1>
+  <p class="lead">Esteros, patios y talleres del Pacífico nariñense, grabados entre 1978 y 1996.</p>
+  
+  <form class="form card" method="post" action="/salas/litoral/abrir"><input type="hidden" name="_csrf" value="HSCONwjsJa1maRPoE_4s43KTT-TGq6C9zx16XsnrAQ0">
+    <div class="field"><label for="prueba">Número de la prueba de escucha</label>
+      <input id="prueba" name="prueba" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="AL-XXXX-XXXX" required>
+      </div>
+    <button class="btn btn-primary" type="submit">Abrir la sala</button>
+  </form>
+  
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Tumaco, Nariño</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+# Secretos / sesiones — NUNCA versionar (regla OPSEC del proyecto)
+*cookie*
+*.cookies
+jar*.txt
+cookies.txt
+*.pem
+*.key
+vdp_cookies.json
+
+# Caches / temporales
+__pycache__/
+*.pyc
+.pytest_cache/
+pw-profile/
+*.tmp
+
+# Artefactos binarios regenerables del scratch de retos
+*.npy
+*.pkl
+*.pcap
+ctf-work/**/frames/
+ctf-work/**/snap/
+ctf-work/**/snap2/
+ctf-work/**/audio/
+*.mp4
+*.webm
+*.m4a
+*.wav
+*.mp3
+
+# --- Repo público (constancia): no redistribuir material del organizador ni notas internas ---
+.commandcode/
+ctf-work/descargas/
+**/jugador/
+*.apk
+*.bin
+*.out
+*.pcap
+*.zip

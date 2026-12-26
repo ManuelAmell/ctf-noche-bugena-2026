@@ -1,0 +1,59 @@
+URL: https://2cfdca783cf9.vpd.do/escucha/AL-7PCW-6WEU
+STATUS: 404
+Content-Length: 1698
+Content-Type: text/html; charset=utf-8
+Set-Cookie: alborada_sesion=[REDACTED]; Expires=Tue, 22 Dec 2026 21:33:56 GMT; Secure; HttpOnly; Path=/; SameSite=Lax
+
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Página no encontrada · Fonoteca Alborada</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/base.css">
+  <link rel="stylesheet" href="/static/alborada.css">
+  
+</head>
+<body class="">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="brand" href="/">
+        <img src="/static/logo.svg" alt="" width="40" height="40" draggable="false">
+        <span class="brand__name">Fonoteca Alborada</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        
+<a href="/reglamento">Reglamento</a>
+
+<a href="/salas">Salas</a>
+<a href="/escucha">Escucha</a>
+<form method="post" action="/salir"><input type="hidden" name="_csrf" value="Yxj0G7kdsewphx-6xufHczh5zPrrGFuo9Cms9EcsE5I"><button class="linklike" type="submit">Salir (curaduria)</button></form>
+
+
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="site-main">
+    
+      
+    
+    
+<section class="wrap narrow error-page">
+  <p class="eyebrow">Error 404</p>
+  <h1>Página no encontrada</h1>
+  <p class="lead">La dirección no existe o ya no está disponible.</p>
+  <p><a class="btn btn-primary" href="/">Volver al inicio</a></p>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__in">
+      <p>Tumaco, Nariño</p>
+      <p class="site-footer__event">Noche Bug-ena · Birdtur y VDP.DO</p>
+    </div>
+  </footer>
+</body>
+</html>
