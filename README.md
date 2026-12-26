@@ -12,7 +12,10 @@
   <img src="imagenes/campeones.png" alt="Pantalla final: ¡CAMPEONES! AREPATECH — 2 de 3 flags" width="760"><br>
   <img src="imagenes/ranking.png" alt="Ranking final: AREPATECH 1.º — 9.567 puntos" width="420">
   <img src="imagenes/certificado-top1.png" alt="Certificado TOP 1 — manuel_amell, grupo AREPATECH" width="330">
+  <img src="imagenes/certificado-top1-nosedimetuxd.png" alt="Certificado TOP 1 verificado — @nosedimetuxd, grupo AREPATECH (LOR-2026-Y6RVM0MQ)" width="330">
 </p>
+
+> 🔎 **Certificados verificables:** [`vdp.do/verify/LOR-2026-Y6RVM0MQ`](https://vdp.do/verify/LOR-2026-Y6RVM0MQ) — ambos integrantes acabaron **Top 1** del CTF.
 
 ---
 
@@ -44,6 +47,10 @@ Algunas técnicas destacadas de la recta final (lote 8–9), en **[`ctf-work/nue
 | **El archivo de sesión: Taquilla Rondador** | Código | **Deserialización insegura (pickle)**: `pickle.loads()` antes de validar, integridad = SHA-256 sin clave → RCE con PoC inofensivo. |
 | **La foto que falta: Archivo Uchuva** | Web | **Path traversal con saneamiento no idempotente**: `....//` sobrevive al filtro que quita `../` una sola vez → se baja la lámina en reserva. |
 | **La guía y la clave: Encomiendas Gulupa** | API | **Inyección de operadores (NoSQL-style)**: `clave` como `{"$ne":"x"}` abre el detalle de un envío ajeno sin su clave. |
+| **Hasta quinientos: Depósito Arazá** | API | **Límite validado antes de la conversión de unidad**: `cantidad ≤ 500` con `unidad: "kg"` = hasta 500 kg por retiro sin firma de jefatura. |
+| **Veintidós grados… de ruido: Cabina Marimba** | Forense | **Fuga por teclado USB en un pcap**: 472 reportes HID de 8 bytes en un `usbmon` del concentrador compartido → decodificando *HID Usage IDs* se reconstruye lo tecleado. |
+| **Solo sale la suma: Fundación Feijoa** | Forense | **Metadatos vivos en `.xlsx`**: estructura OOXML interna y hojas ocultas que el visor no muestra. |
+| **Editorial Sanjuanero** | Forense | **Control de cambios sin aceptar en `.docx`**: `<w:del>`/`<w:delText>` y comentarios resueltos (`w15:done`) dentro del ZIP. |
 
 > Metodología, scripts y evidencia de cada uno en sus carpetas. Las playbooks Red/Blue que preparamos
 > para el formato attack-defense están en **[`ctf-reportes/playbooks/`](./ctf-reportes/playbooks/)**.
@@ -71,10 +78,12 @@ ruido, apagar el panel de Blue y dejar cebos. **Una de las 3 "flags" es un señu
 Las pistas (minutos 10/22/35) mapearon cada flag a una vulnerabilidad:
 
 **🔑 Flag 3 — «La clave de la bodega» (reset de contraseña)** → capturada por `@nosedimetuxd`.
-El endpoint de recuperación `/recuperar/codigo` entregaba un **código de 4 cifras sin límite de intentos**.
-Descubriendo que el código era **determinista por cuenta**, se reconstruyó y se **tomó la cuenta de
-gerencia** (`gerencia@tamarua.example`, correo visible en la portada) → el tablero `/gerencia` mostró la
-flag.
+El endpoint de recuperación `/recuperar/codigo` aceptaba un **código de 4 cifras sin límite de intentos**
+en esa ruta (el `429` solo castigaba otras). La pista lo decía: *«¿cuántas veces te deja fallar?»* — la
+respuesta era **más de 10.000 veces a ~200 pet/s**. La fuerza bruta del espacio completo tomó **~48 s**,
+renovando el código cada 25 fallos (el código vencía por presupuesto de fallos). Cayó el código `6300`,
+se cambió la clave de la cuenta de **gerencia** (`gerencia@tamarua.example`, correo visible en la
+portada) → el tablero `/gerencia` mostró la flag.
 
 **🔑 Flag 2 — «La nota de la familia dueña» (IDOR)** → capturada por **`@manuel_amell`**.
 `GET /reservas/<id>/comprobante` **no valida propietario** (IDOR confirmado leyendo comprobantes de otras
@@ -123,9 +132,11 @@ Flag 3 (clave de la bodega): VDP{final_c_17b9374509655415}
 - **[`README.md`](./README.md)** — esta constancia.
 - **[`EMPEZAR-AQUI.md`](./EMPEZAR-AQUI.md)** — punto de entrada / mapa detallado.
 - **[`ctf-reportes/`](./ctf-reportes/)** — todos los reportes por reto + `PROGRESO.md` (historial) +
-  `playbooks/` (guías Red/Blue).
+  `playbooks/` (guías Red/Blue). **Cubre los 82+ retos de la fase de retos**: cuando ambos integrantes
+  escribimos reporte del mismo reto, las dos versiones conviven (la nuestra lleva sufijo `-nosotros`).
 - **[`ctf-work/`](./ctf-work/)** — scratch de trabajo: análisis, solvers y notas por reto.
-- **`imagenes/`** — capturas de la victoria (pantalla de campeones, ranking). *(añadir)*
+- **`imagenes/`** — capturas de la victoria (pantalla de campeones, ranking) y los **certificados
+  verificables** de ambos integrantes (`LOR-2026-Y6RVM0MQ` → [`vdp.do/verify/...`](https://vdp.do/verify/LOR-2026-Y6RVM0MQ)).
 - `CLAUDE.md` / `AGENTS.md` — instrucciones del flujo multi-agente usadas durante el evento.
 
 ---
