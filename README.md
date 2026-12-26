@@ -9,8 +9,9 @@
 > aislados; el evento ya cerró.
 
 <p align="center">
-  <!-- Suelta aquí las capturas en imagenes/ -->
-  <img src="imagenes/campeones.png" alt="Pantalla final: ¡CAMPEONES! AREPATECH — 2 de 3 flags" width="720">
+  <img src="imagenes/campeones.png" alt="Pantalla final: ¡CAMPEONES! AREPATECH — 2 de 3 flags" width="760"><br>
+  <img src="imagenes/ranking.png" alt="Ranking final: AREPATECH 1.º — 9.567 puntos" width="420">
+  <img src="imagenes/certificado-top1.png" alt="Certificado TOP 1 — manuel_amell, grupo AREPATECH" width="330">
 </p>
 
 ---
