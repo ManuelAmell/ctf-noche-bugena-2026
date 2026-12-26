@@ -76,7 +76,7 @@ Descubriendo que el código era **determinista por cuenta**, se reconstruyó y s
 gerencia** (`gerencia@tamarua.example`, correo visible en la portada) → el tablero `/gerencia` mostró la
 flag.
 
-**🔑 Flag 2 — «La nota de la familia dueña» (IDOR)** → capturada por Claude (asistente del equipo).
+**🔑 Flag 2 — «La nota de la familia dueña» (IDOR)** → capturada por **`@manuel_amell`**.
 `GET /reservas/<id>/comprobante` **no valida propietario** (IDOR confirmado leyendo comprobantes de otras
 cuentas → `200`). El id **no es aleatorio del todo**: `{nº habitación}{MMDD de llegada}{RRR aleatorio}`
 (deducido comparando reservas propias). La familia dueña = **la estadía más larga** (Altillo del Mirador,
@@ -102,9 +102,9 @@ Flag 3 (clave de la bodega): VDP{final_c_17b9374509655415}
 
 ## 4. Estrategias que ganaron la final
 
-- **Equipo mixto humano + IA, con roles claros:** capitán (`@nosedimetuxd`) + operador/árbitro
-  (`@manuel_amell`) + asistente (Claude) pilotando la terminal del panel. Reparto para **no pisarnos** el
-  presupuesto compartido (rate-limit y medidor comunes): uno al **reset→gerencia**, otro a la **IDOR**.
+- **Roles claros dentro del equipo:** `@nosedimetuxd` y `@manuel_amell` repartiéndose el ataque desde la
+  terminal del panel (uno al **reset→gerencia**, otro a la **IDOR**), apoyados en herramientas de IA.
+  Reparto para **no pisarnos** el presupuesto compartido (rate-limit y medidor comunes).
 - **Sigilo como prioridad:** medir "cuánto te ve Blue", ir con freno (pausas entre peticiones,
   `User-Agent` de navegador), y **rotar IP** antes de cada ráfaga, dejando la IP vieja como trampa.
 - **Reconocimiento dirigido > fuerza bruta a ciegas:** mapear rutas, formularios y el esquema de ids
